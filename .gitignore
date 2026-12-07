@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Documents
+Documents/
+
+# Data
+data/
+# Crawler harvested data
+harvest/

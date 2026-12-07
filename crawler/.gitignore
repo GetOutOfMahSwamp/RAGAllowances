@@ -1,0 +1,4 @@
+# Harvested pages are data: keep them out of Git
+harvest/
+__pycache__/
+.pytest_cache/
